@@ -1,6 +1,11 @@
 {
   "btn-lang": "EN",
-  "ABOUT": ["來自台灣的APP工程師，","擁有Flutter, Swift, PySpark, SQL, VUE與專案管理等經驗。", "閒暇時喜歡旅行、喜歡攝影、喜歡宅在家裡和貓大眼瞪小眼。", "曾任職於醫療、金融、餐飲業、自行創業經營。樂於學習新知、接受挑戰。"],
+  "ABOUT": [
+    "來自台灣的 Flutter / Mobile 工程師。",
+    "具備跨平台 App 開發經驗，參與電商核心功能、從零建置 App、第三方服務整合與 iOS / Android Native Bridge。",
+    "目前獨立負責購物車、結帳、訂單管理，並將 ML Kit 物件偵測導入正式影像驗證流程。",
+    "閒暇時喜歡旅行、攝影，以及和貓大眼瞪小眼。樂於學習新知、接受挑戰。"
+  ],
   "SECTION_TITLE": {
     "ABOUT": "關於我",
     "EX": "工作經驗",
@@ -10,38 +15,41 @@
     "WORK": "作品",
     "SE": "其他經歷"
   },
-  "EXS":[
+  "EXS": [
     {
       "TIME": "2024 Jun - 現職",
       "JOB_TITLE": "Flutter工程師",
-      "COMPANY": "現職公司",
+      "COMPANY": "電商平台",
       "DESCRIPTIONS": [
-        "開發電商Flutter App，狀態管理使用Riverpod與BLoc。透過Dio處理API請求",
-        "撰寫Widget Test與Unit Test​，了解Appium自動化測試",
-        "Firebase Remote Config 與A/B Testing"
+        "獨立負責 Flutter 核心功能：購物車、結帳、訂單管理、物流追蹤、會員登入與個人資料，使用 Riverpod 狀態管理並串接 API",
+        "實作多商品 / Variant 購物車選項、數量管理，以及價格、庫存與折扣狀態即時更新",
+        "使用 Google ML Kit Object Detection 建置正式影像驗證流程，處理 Bounding Box 與幾何座標後再送後端 API",
+        "與 PM、設計師、後端工程師協作需求與 Git Branch / Merge Request 流程",
+        "參與 Sealed Box 功能開發與上線；上線三週累積 400+ 訂單、約港幣 50 萬營收",
+        "以 Google Teachable Machine 訓練模型並匯出 TensorFlow Lite，進行裝置端影像分類技術驗證"
       ]
-    },    
+    },
     {
       "TIME": "2023 Nov - 2024 Apr",
       "JOB_TITLE": "高級工程師",
       "COMPANY": "南一書局/萬通教育有限公司",
       "DESCRIPTIONS": [
-        "Flutter APP 專案啟動與開發",
-        "與原生(iOS/Android)工程師合作開發混生APP",
-        "團隊合作開發",
-        "iOS/Android APP 上架與發布"
+        "參與 Flutter App 從零建置：專案初始化、UI 元件庫、狀態管理、API 串接與 Flutter flavors 環境設定",
+        "使用 BLoC / Cubit 做狀態管理，並以 Freezed / build_runner 進行 Model 與程式碼產生",
+        "串接 Sendbird 即時通訊、App 內購（IAP）與 Firebase Crashlytics",
+        "與 iOS / Android 工程師協作，透過 Platform Channels 橋接 Flutter 與 Native SDK",
+        "處理開發期間 Bug，提升效能與穩定性"
       ]
-    },  
+    },
     {
       "TIME": "2023 May - 2023 Nov",
       "JOB_TITLE": "Flutter工程師 / PM",
-      "COMPANY": "干城數碼有限公司",
+      "COMPANY": "干城數碼有限公司（Acer IT 專案）",
       "DESCRIPTIONS": [
-        "在Acer IT部門駐點開發Flutter開發APP",
-        "串接GraphQL",
-        "團隊合作開發",
-        "專案管理",
-        "iOS/Android APP 上架與發布"
+        "開發 Flutter App 功能，串接 GraphQL API、多語系支援與 Firebase Push Notifications",
+        "直接與產品負責人及使用者溝通，拆解需求為開發任務並協調交付時程",
+        "處理中國市場區域服務相容議題",
+        "iOS / Android APP 上架與發布"
       ]
     },
     {
@@ -49,27 +57,22 @@
       "JOB_TITLE": "軟體開發工程師",
       "COMPANY": "友教有限公司",
       "DESCRIPTIONS": [
-        "使用Flutter開發多平台應用程式",
-        "使用VUE+Bootstrap開發網頁",
-        "使用Swift開發iOS手機APP",
-        "使用Python + SQL進行資料處理",
-        "教導國小學童學習程式語言",
-        "與後端工程師配合，使用RESTful API",
-        "與客戶PM配合"
+        "跨平台開發經驗：Flutter App、Vue 與 REST API 串接",
+        "Swift Playground Book 開發與藍牙裝置連線",
+        "接觸 Kotlin 開發",
+        "與後端工程師配合，使用 RESTful API",
+        "教導國小學童學習程式語言"
       ]
     },
     {
       "TIME": "2017 May - 2020 Dec",
-      "JOB_TITLE": "餐飲業店經理",
+      "JOB_TITLE": "共同創辦人 / 店經理",
       "COMPANY": "台北市知名加盟手搖飲料店 x 3、二十三號藝文、啤研所股份有限公司",
       "DESCRIPTIONS": [
-        "加盟知名手搖飲料店，評估人流決定地點",
+        "經營三家加盟店，於 180+ 家門市中名列月營業額前十",
         "制定店內各項標準作業流程",
         "雇用、訓練員工及排班",
-        "控管進出貨",
-        "開發、維護客源",
-        "三家店均為該品牌當時全台月營業額前十",
-        "與活動企劃討論安排活動"
+        "帶動月營收成長 20%–36%"
       ]
     },
     {
@@ -78,7 +81,7 @@
       "COMPANY": "花旗商業銀行",
       "DESCRIPTIONS": [
         "銀行電話專員，負責語音協助顧客進行各項交易",
-        "為該批新進訓練人員中綜合KPI第一"
+        "為該批新進訓練人員中綜合 KPI 第一"
       ]
     },
     {
@@ -86,10 +89,8 @@
       "JOB_TITLE": "專案執行人員",
       "COMPANY": "長庚醫療財團法人林口長庚總院",
       "DESCRIPTIONS": [
-        "執行衛福部與醫院合作專案",
-        "業務單位接洽、安排差旅",
-        "規劃專案時程",
-        "專案數據與進度彙整、撰寫結案報告等"
+        "支援醫院與政府相關專案",
+        "利害關係人協調、時程安排與報告彙整"
       ]
     }
   ],
@@ -101,37 +102,36 @@
       "DESCRIPTIONS": ["網頁設計、平面設計、動畫設計、電腦程式語法"]
     }
   ],
-"SKILLS": [
-  {
-    "TITLE": "行動開發 (Flutter Development)",
-    "SUBTITLE": "Flutter, Dart, Swift, Kotlin, Riverpod, BLoC",
-    "DESCRIPTIONS": [
-      "運用 BLoC/Cubit 與 Riverpod 處理複雜業務邏輯。",
-      "了解依賴注入 (injectable) 與模組化開發概念，並能封裝高複用性組件（如分頁邏輯）。",
-      "熟悉 RESTful API 整合，並具備處理多樣化異步數據與文件更新檢查之實務經驗。",
-      "具備與後端團隊協作定義 API 規格及處理複雜資料結構之能力。"
-    ]
-  },
-  {
-    "TITLE": "AI 輔助開發與工程實務",
-    "SUBTITLE": "AI Tools, Custom Lint, Git, CI/CD",
-    "DESCRIPTIONS": [
-      "善於運用 Cursor 與 GitHub Copilot 等 AI 工具輔助程式碼重構、Debug 及邏輯撰寫。",
-      "了解並曾實作 custom_lint 自定義規則，協助團隊落實程式碼撰寫標準。",
-      "熟悉 Git 版本控制與 Agile 開發流程，並了解行動端 CI/CD 自動化部署基本概念。"
-    ]
-  },
-  {
-    "TITLE": "專案執行與跨領域協作",
-    "SUBTITLE": "Project Execution, Figma, UI/UX Implementation",
-    "DESCRIPTIONS": [
-      "具備多個專案從零到一開發經驗，負責過購物車、結帳流程及訂單管理等核心模組。",
-      "擁有多媒體設計背景，能精準還原 Figma 設計細節，並與設計師高效溝通技術實作。",
-      "具備獨立解決開發問題的能力，並持續關注 Flutter 社群新技術與 AI 應用趨勢。"
-    ]
-  }
-],
-  "CERTIS":[
+  "SKILLS": [
+    {
+      "TITLE": "Flutter & 狀態管理",
+      "SUBTITLE": "Flutter, Dart, Riverpod, BLoC / Cubit",
+      "DESCRIPTIONS": [
+        "具備電商與即時通訊產品的端到端 Flutter 功能交付經驗。",
+        "運用 Riverpod 與 BLoC / Cubit 處理複雜業務邏輯與跨頁狀態同步。",
+        "具備從零建置 App、可重用 UI 元件與模組化架構經驗。"
+      ]
+    },
+    {
+      "TITLE": "API、資料與行動整合",
+      "SUBTITLE": "Dio, REST, GraphQL, Firebase, Sendbird, IAP, Platform Channels",
+      "DESCRIPTIONS": [
+        "以 Dio 整合 REST / GraphQL API，處理異步資料與 JSON 結構。",
+        "實務使用 Firebase Remote Config、A/B Testing、Push Notifications、Crashlytics。",
+        "串接 Sendbird 即時通訊、App 內購，並透過 Platform Channels 與 Native 溝通。"
+      ]
+    },
+    {
+      "TITLE": "影像辨識 AI 與工具",
+      "SUBTITLE": "ML Kit, TensorFlow Lite, Freezed, Figma, Swift, Kotlin, Vue",
+      "DESCRIPTIONS": [
+        "具備 Google ML Kit Object Detection 與 Bounding Box 座標處理的正式流程經驗。",
+        "以 Google Teachable Machine / TensorFlow Lite 進行裝置端影像分類技術驗證。",
+        "日常工具包含 Freezed、build_runner、Flutter flavors、Figma、Git，以及 Swift / Kotlin / Vue。"
+      ]
+    }
+  ],
+  "CERTIS": [
     {
       "TITLE": "Swift Associate",
       "IMG": "https://images.credly.com/size/300x300/images/d9598c1a-2f59-49b9-b7fc-a764bf23b4d5/image.png",
@@ -144,76 +144,75 @@
     },
     {
       "TITLE": "語言能力",
-      "ITEMS": ["中文：母語", "英文：TOEIC 925"]
+      "ITEMS": ["中文：母語", "英文：TOEIC Listening and Reading 925 / 990"]
     }
   ],
-  "WORKS":[
+  "WORKS": [
     {
       "TITLE": "Collect2Day APP",
       "IMG": "collect2day.png",
-      "DESCRIPTIONS": 
-      "從頭開始的 Flutter 專案，採用 Riverpod 進行狀態管理。負責購物車與結帳、訂單等功能開發。",
+      "DESCRIPTIONS": "Flutter 電商 App，採用 Riverpod。獨立負責購物車、結帳、訂單管理與相關會員流程，並參與具營收成果的功能上線。",
       "VIEW": "https://apps.apple.com/tw/app/collect2day-%E8%B2%B7%E9%81%8D%E5%85%A8%E7%90%83%E6%94%B6%E8%97%8F/id6737769092"
     },
     {
       "TITLE": "Buy & Ship APP",
       "IMG": "buynship.png",
-      "DESCRIPTIONS": 
-      "主要負責開發Trending Merchant功能，並主導部分重構，將分頁功能抽為可重複使用的元件，提升開發效率。",
+      "DESCRIPTIONS": "主要負責開發 Trending Merchant 功能，並主導部分重構，將分頁功能抽為可重複使用的元件，提升開發效率。",
       "VIEW": "https://apps.apple.com/tw/app/buy-ship/id1474193162"
     },
     {
       "TITLE": "OneWordz APP",
       "IMG": "one_wordz.png",
-      "DESCRIPTIONS": "從頭開發的Flutter專案，具有APP訂閱功能，使用Remote Config及串接AI機器人",
+      "DESCRIPTIONS": "從頭開發的 Flutter 專案，具有 APP 訂閱功能，使用 Remote Config 及串接 AI 機器人。",
       "VIEW": "https://play.google.com/store/apps/details?id=com.nani.OneWords"
     },
     {
       "TITLE": "OneMMS APP",
       "IMG": "one_mms.png",
-      "DESCRIPTIONS": "從頭開發的Flutter專案，串接第三方即時通訊SDK，推播通知及導頁功能。",
+      "DESCRIPTIONS": "從頭開發的 Flutter 專案，串接第三方即時通訊 SDK（Sendbird）、推播通知及導頁功能。",
       "VIEW": "https://play.google.com/store/apps/details?id=com.nani.mms"
     },
     {
       "TITLE": "Earth Mission APP",
       "IMG": "earth_mission.jpg",
-      "DESCRIPTIONS": "與團隊合作開發的Flutter APP，使用Bloc做狀態管理，後端串接GraphQL。在App Store與Google Play Store中可以下載。",
+      "DESCRIPTIONS": "與團隊合作開發的 Flutter APP，使用 Bloc 做狀態管理，後端串接 GraphQL。在 App Store 與 Google Play Store 中可以下載。",
       "VIEW": "https://apps.apple.com/tw/app/earth-mission-app/id1633165996"
     },
     {
       "TITLE": "作品集網頁",
       "IMG": "works_1.jpg",
-      "DESCRIPTIONS": "使用 Vue 3 Cli, CSS, Bootstrap, SASS 及 Pug製作的網頁，支援RWD及雙語切換。",
+      "DESCRIPTIONS": "使用 Vue 3 Cli, CSS, Bootstrap, SASS 及 Pug 製作的網頁，支援 RWD 及雙語切換。",
       "CODE": "https://github.com/shaynec25/portfolio"
     },
     {
       "TITLE": "考勤系統使用者APP",
       "IMG": "works_5.gif",
-      "DESCRIPTIONS": "使用 Flutter 製作的多平台APP，讀取及寫入API來記錄打卡及排班狀態。",
+      "DESCRIPTIONS": "使用 Flutter 製作的多平台 APP，讀取及寫入 API 來記錄打卡及排班狀態。",
       "ISAPP": true
     },
     {
       "TITLE": "單字卡 App",
       "IMG": "works_9.gif",
-      "DESCRIPTIONS": "使用Flutter 和 Google Apps Script 製作的APP，讓使用者可以顯示Google Sheets上記錄的單字。並且可以建立上傳新的單字到Google Sheets上。",
+      "DESCRIPTIONS": "使用 Flutter 和 Google Apps Script 製作的 APP，讓使用者可以顯示 Google Sheets 上記錄的單字，並且可以建立上傳新的單字到 Google Sheets 上。",
       "CODE": "https://github.com/shaynec25/vocab_card",
       "VIEW": "https://shaynec25.github.io/demos/vocabulary-card/#/",
       "ISAPP": true
     }
   ],
-  "SE": [  {
-    "TIME": "2014 Nov - 2016 Apr",
-    "TITLE": "澳洲打工度假",
-    "LOCATION": "Australia",
-    "IMG": "tas.jpg",
-    "IMG_DES": "在Tasmania看到的南極光",
-    "DESCRIPTIONS": [
-      "獨自規劃、前往澳洲打工度假",
-      "到Tasmania享受大自然",
-      "在全英語環境下工作",
-      "因為想去大堡礁，靠著蒐集島上渡假村的email，發信主動得到聖靈群島工作"
-    ]
-  },
+  "SE": [
+    {
+      "TIME": "2014 Nov - 2016 Apr",
+      "TITLE": "澳洲打工度假",
+      "LOCATION": "Australia",
+      "IMG": "tas.jpg",
+      "IMG_DES": "在Tasmania看到的南極光",
+      "DESCRIPTIONS": [
+        "獨自規劃、前往澳洲打工度假",
+        "到Tasmania享受大自然",
+        "在全英語環境下工作",
+        "因為想去大堡礁，靠著蒐集島上渡假村的email，發信主動得到聖靈群島工作"
+      ]
+    },
     {
       "TIME": "2012 Jun - 2012 Oct",
       "TITLE": "美國打工度假",

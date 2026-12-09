@@ -19,7 +19,7 @@ export default defineComponent({
     return {
       typeText: [
         "I am...",
-        "a Flutter Developer,",
+        "a Flutter / Mobile Engineer,",
         "a Traveler,",
         "a Cat Lover,",
         "and more...",
